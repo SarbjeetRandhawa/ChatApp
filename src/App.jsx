@@ -1,7 +1,26 @@
-const App = () => {
-  return (
-    <div className=''>App</div>
-  )
-}
+import List from "./components/list/list";
+import Chat from "./components/chat/chat";
+import Detail from "./components/detail/detail";
+import Login from "./components/login/login";
+import Notification from "./components/notification/notification";
 
-export default App
+
+const App = () => {
+  const user = true;
+  return (
+    <div className="container">
+      {user ? (
+        <>
+          <List />
+          <Chat />
+          <Detail />
+        </>
+      ) : (
+        <Login />
+      )}
+      <Notification/>
+    </div>
+  );
+};
+
+export default App;
